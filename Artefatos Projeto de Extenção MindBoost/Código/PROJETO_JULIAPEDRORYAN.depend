@@ -1,0 +1,17 @@
+# depslib dependency file v1.0
+1764528431 source:c:\users\julia\desktop\projeto oficial\projeto_juliapedroryan\main.c
+	<stdio.h>
+	<stdlib.h>
+	<ctype.h>
+	<locale.h>
+	<string.h>
+	<time.h>
+
+1764528432 source:c:\users\ryan\downloads\projeto_juliapedroryan\main.c
+	<stdio.h>
+	<stdlib.h>
+	<ctype.h>
+	<locale.h>
+	<string.h>
+	<time.h>
+
